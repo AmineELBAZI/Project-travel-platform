@@ -1,7 +1,8 @@
 import { Link } from 'react-router-dom';
-import { Compass, MapPin, Mail, MessageCircle } from 'lucide-react';
-import { business, accommodations } from '@/data/business';
+import { MapPin, Mail, MessageCircle } from 'lucide-react';
+import { business } from '@/data/business';
 import { useI18n } from '@/i18n/I18nContext';
+import BrandLogo from './BrandLogo';
 
 export default function Footer() {
   const { t } = useI18n();
@@ -9,18 +10,10 @@ export default function Footer() {
   return (
     <footer className="bg-navy-dark text-white/80">
       <div className="mx-auto max-w-8xl px-4 py-16 sm:px-6 lg:px-8">
-        <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-4">
+        <div className="grid gap-12 md:grid-cols-2 lg:grid-cols-3">
           {/* Brand */}
           <div className="lg:col-span-1">
-            <Link to="/" className="flex items-center gap-2.5">
-              <span className="flex h-11 w-11 items-center justify-center rounded-full border border-gold/40 bg-navy">
-                <Compass className="h-5 w-5 text-gold" />
-              </span>
-              <span className="flex flex-col leading-none">
-                <span className="font-display text-xl font-semibold text-white">ATLAS</span>
-                <span className="text-[0.6rem] font-medium tracking-[0.2em] text-gold">BY AYOUB</span>
-              </span>
-            </Link>
+            <BrandLogo />
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-white/70">{t('footer.description')}</p>
             <p className="mt-4 font-display text-base italic text-gold">{t('footer.tagline')}</p>
           </div>
@@ -29,28 +22,22 @@ export default function Footer() {
           <div>
             <h4 className="font-display text-base font-semibold text-white">{t('footer.navigation')}</h4>
             <ul className="mt-4 space-y-2.5 text-sm">
-              <li><Link to="/" className="transition-colors hover:text-gold">{t('nav.home')}</Link></li>
+              <li>
+                <Link
+                  to="/"
+                  className="transition-colors hover:text-gold"
+                  onClick={() => {
+                    if (window.location.pathname === '/') {
+                      window.scrollTo({ top: 0, behavior: 'smooth' });
+                    }
+                  }}
+                >
+                  {t('nav.home')}
+                </Link>
+              </li>
               <li><Link to="/services" className="transition-colors hover:text-gold">{t('nav.services')}</Link></li>
+              <li><Link to="/#experiences" className="transition-colors hover:text-gold">{t('nav.experiences')}</Link></li>
               <li><Link to="/contact" className="transition-colors hover:text-gold">{t('nav.contact')}</Link></li>
-            </ul>
-          </div>
-
-          {/* Accommodation */}
-          <div>
-            <h4 className="font-display text-base font-semibold text-white">{t('footer.accommodation')}</h4>
-            <ul className="mt-4 space-y-2.5 text-sm">
-              {accommodations.map((a) => (
-                <li key={a.id}>
-                  <a
-                    href={a.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="transition-colors hover:text-gold"
-                  >
-                    {t(a.titleKey)}
-                  </a>
-                </li>
-              ))}
             </ul>
           </div>
 

@@ -5,7 +5,6 @@ import {
   Map,
   UserRound,
   Route,
-  Building2,
   ArrowUpRight,
   type LucideIcon,
 } from 'lucide-react';
@@ -19,7 +18,6 @@ const iconMap: Record<string, LucideIcon> = {
   Map,
   UserRound,
   Route,
-  Building2,
 };
 
 const titleKey = (id: string): TranslationKey => `service.${id}.title` as TranslationKey;

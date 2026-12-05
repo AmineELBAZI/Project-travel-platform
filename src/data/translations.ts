@@ -1,21 +1,47 @@
 import type { Language } from './business';
 
 export type TranslationKey =
+    | 'brand.slogan'
     | 'nav.home'
+    | 'nav.about'
+    | 'nav.experiences'
     | 'nav.services'
     | 'nav.contact'
     | 'nav.bookNow'
     | 'hero.title'
     | 'hero.description'
     | 'hero.exploreServices'
-    | 'hero.bookStay'
     | 'intro.title'
     | 'intro.body1'
     | 'intro.body2'
     | 'featured.title'
     | 'featured.subtitle'
+    | 'experience.marrakech'
+    | 'experience.atlas'
+    | 'experience.ourika'
+    | 'experience.essaouira'
+    | 'experience.sahara'
+    | 'experience.agafay'
+    | 'experience.kasbah'
+    | 'experience.custom'
+    | 'experience.custom.description'
+    | 'desert.title'
+    | 'desert.subtitle'
     | 'destinations.title'
     | 'destinations.subtitle'
+    | 'citiesGallery.eyebrow'
+    | 'citiesGallery.title'
+    | 'citiesGallery.subtitle'
+    | 'citiesGallery.hint'
+    | 'citiesGallery.count'
+    | 'citiesGallery.previousImage'
+    | 'citiesGallery.nextImage'
+    | 'citiesGallery.marrakech'
+    | 'citiesGallery.casablanca'
+    | 'citiesGallery.chefchaouen'
+    | 'citiesGallery.rabat'
+    | 'citiesGallery.fes'
+    | 'citiesGallery.merzouga'
     | 'destinations.marrakech.description'
     | 'destinations.atlas.description'
     | 'destinations.agafay.description'
@@ -106,20 +132,6 @@ export type TranslationKey =
     | 'destinations.activity.kasbahVisits'
     | 'destinations.activity.rockPhotography'
     | 'destinations.activity.berberVillageDiscovery'
-    | 'accommodation.title'
-    | 'accommodation.subtitle'
-    | 'accommodation.all'
-    | 'accommodation.airbnb'
-    | 'accommodation.booking'
-    | 'accommodation.viewBook'
-    | 'accommodation.airbnbLabel'
-    | 'accommodation.bookingLabel'
-    | 'accommodation.listing1.title'
-    | 'accommodation.listing1.description'
-    | 'accommodation.listing2.title'
-    | 'accommodation.listing2.description'
-    | 'accommodation.listing3.title'
-    | 'accommodation.listing3.description'
     | 'why.title'
     | 'why.subtitle'
     | 'why.personalized.title'
@@ -139,7 +151,6 @@ export type TranslationKey =
     | 'footer.description'
     | 'footer.navigation'
     | 'footer.transportation'
-    | 'footer.accommodation'
     | 'footer.contact'
     | 'footer.rights'
     | 'footer.tagline'
@@ -148,22 +159,19 @@ export type TranslationKey =
     | 'services.gallery.title'
     | 'services.transport.title'
     | 'services.transport.subtitle'
-    | 'services.accommodation.title'
-    | 'services.accommodation.subtitle'
     | 'services.contactWhatsapp'
-    | 'services.bookExternal'
     | 'service.private-transportation.title'
     | 'service.private-transportation.body'
     | 'service.airport-transfers.title'
     | 'service.airport-transfers.body'
+    | 'service.hotel-transfers.title'
+    | 'service.hotel-transfers.body'
     | 'service.morocco-excursions.title'
     | 'service.morocco-excursions.body'
     | 'service.private-driver.title'
     | 'service.private-driver.body'
     | 'service.customized-trips.title'
     | 'service.customized-trips.body'
-    | 'service.holiday-apartments.title'
-    | 'service.holiday-apartments.body'
     | 'contact.title'
     | 'contact.subtitle'
     | 'contact.fullName'
@@ -222,21 +230,47 @@ export type TranslationKey =
     | 'contact.languages';
 
 const en: Record<TranslationKey, string> = {
+  'brand.slogan': 'Discover Morocco, Experience the Difference.',
   'nav.home': 'Home',
+  'nav.about': 'About',
+  'nav.experiences': 'Experiences',
   'nav.services': 'Services',
   'nav.contact': 'Contact',
   'nav.bookNow': 'Book Now',
-  'hero.title': 'Discover Morocco, Travel Beyond Expectations.',
-  'hero.description': 'Explore Morocco with Ayoub through private transportation, unforgettable excursions and comfortable accommodation.',
-  'hero.exploreServices': 'Explore Services',
-  'hero.bookStay': 'Book Your Stay',
-  'intro.title': 'Welcome to Atlas By Ayoub',
-  'intro.body1': 'Born in the heart of Marrakech, Atlas By Ayoub is your trusted partner for discovering the real Morocco. We blend local knowledge with genuine hospitality to craft journeys that go far beyond the ordinary.',
-  'intro.body2': 'From the golden dunes of the Sahara to the vibrant souks of Marrakech, every trip is personalized around you — your pace, your interests, your comfort.',
+  'hero.title': 'Discover the Magic of Morocco',
+  'hero.description': 'Experience Morocco through private tours, unforgettable adventures, and personalized journeys with Abdelilah.',
+  'hero.exploreServices': 'Explore Our Experiences',
+  'intro.title': 'Your Private Gateway to Morocco',
+  'intro.body1': 'Based in Marrakech, Abdelilah Private Tours brings together deep local knowledge and genuine Moroccan hospitality to make every journey feel personal.',
+  'intro.body2': 'From the Atlas foothills to the desert and the Atlantic coast, your itinerary is shaped around your interests, your pace, and your comfort.',
   'featured.title': 'Featured Services',
   'featured.subtitle': 'Everything you need for a seamless Moroccan journey, in one place.',
+  'experience.marrakech': 'Marrakech City Tours',
+  'experience.atlas': 'Atlas Mountains Excursions',
+  'experience.ourika': 'Ourika Valley',
+  'experience.essaouira': 'Essaouira Day Trips',
+  'experience.sahara': 'Sahara Desert Adventures',
+  'experience.agafay': 'Agafay Desert Experiences',
+  'experience.kasbah': 'Ouarzazate & Aït Ben Haddou',
+  'experience.custom': 'Customized Private Tours',
+  'experience.custom.description': 'Tell us what inspires you and we will shape a private Moroccan journey around your interests, timing, and travel style.',
+  'desert.title': 'Desert Adventures, Your Way',
+  'desert.subtitle': 'From quad rides across the Agafay landscape to golden-hour sunsets and relaxed evenings, discover the desert at your own pace.',
   'destinations.title': 'Popular Destinations',
   'destinations.subtitle': 'Explore the most breathtaking corners of Morocco.',
+  'citiesGallery.eyebrow': 'The colors of Morocco',
+  'citiesGallery.title': 'Six cities. Six different worlds.',
+  'citiesGallery.subtitle': 'From medinas washed in blue to the golden edge of the Sahara, find the city that calls to you.',
+  'citiesGallery.hint': 'Hover to fan the cards; use the arrows to browse the photos',
+  'citiesGallery.count': 'destinations',
+  'citiesGallery.previousImage': 'Previous photo',
+  'citiesGallery.nextImage': 'Next photo',
+  'citiesGallery.marrakech': 'The Red City',
+  'citiesGallery.casablanca': 'The White City',
+  'citiesGallery.chefchaouen': 'The Blue City',
+  'citiesGallery.rabat': 'The Green City',
+  'citiesGallery.fes': 'The Brown City',
+  'citiesGallery.merzouga': 'The Golden Desert',
   'destinations.marrakech.description': 'Discover the Red City, explore its colorful souks, historic palaces and lively squares. Experience the magic of Moroccan culture and traditions.',
   'destinations.atlas.description': 'Escape to the breathtaking Atlas Mountains, discover traditional Berber villages, dramatic landscapes and spectacular mountain views.',
   'destinations.agafay.description': 'Experience the magic of Agafay Desert with golden rocky landscapes, unforgettable sunsets and authentic desert adventures just outside Marrakech.',
@@ -327,20 +361,6 @@ const en: Record<TranslationKey, string> = {
   'destinations.activity.kasbahVisits': 'Kasbah Visits',
   'destinations.activity.rockPhotography': 'Rock Formation Photography',
   'destinations.activity.berberVillageDiscovery': 'Berber Village Discovery',
-  'accommodation.title': 'Find Your Perfect Stay in Marrakech',
-  'accommodation.subtitle': 'Book one of our six hand-picked properties on Airbnb or Booking.com.',
-  'accommodation.all': 'All',
-  'accommodation.airbnb': 'Airbnb',
-  'accommodation.booking': 'Booking.com',
-  'accommodation.viewBook': 'View & Book',
-  'accommodation.airbnbLabel': 'Airbnb',
-  'accommodation.bookingLabel': 'Booking.com',
-  'accommodation.listing1.title': 'Plaza Apartment',
-  'accommodation.listing1.description': 'Plaza Apartment is ideally located in Marrakech, in the Guéliz district. It features a terrace.',
-  'accommodation.listing2.title': 'Bright 2-bedroom apartment in Guéliz, near the Plaza, with free parking',
-  'accommodation.listing2.description': 'The accommodation Bright 2-bedroom apartment in Guéliz, near the Plaza, with free parking welcomes you to Marrakech.',
-  'accommodation.listing3.title': 'Gueliz Appartement',
-  'accommodation.listing3.description': 'Located in Marrakech, Gueliz Appartement offers a garden. This apartment has free private parking, a 24-hour front desk, and free Wi-Fi.',
   'why.title': 'Why Choose Us',
   'why.subtitle': 'Travel with confidence, comfort and a local you can trust.',
   'why.personalized.title': 'Personalized Travel',
@@ -356,35 +376,31 @@ const en: Record<TranslationKey, string> = {
   'cta.title': 'Ready to Discover Morocco?',
   'cta.subtitle': "Let's plan your perfect trip together. Reach out today and start your journey.",
   'cta.explore': 'Explore Services',
-  'cta.contact': 'Contact Ayoub',
-  'footer.description': 'Atlas By Ayoub — your trusted Moroccan travel partner for private transportation, unforgettable excursions and comfortable accommodation in Marrakech.',
+  'cta.contact': 'Contact Us',
+  'footer.description': 'Abdelilah Private Tours is your Marrakech-based partner for private transportation and memorable excursions across Morocco.',
   'footer.navigation': 'Navigation',
   'footer.transportation': 'Transportation',
-  'footer.accommodation': 'Accommodation',
   'footer.contact': 'Contact',
   'footer.rights': 'All rights reserved.',
-  'footer.tagline': 'Explore Beyond the Ordinary.',
+  'footer.tagline': 'Discover Morocco, Experience the Difference.',
   'services.tourism.title': 'Tourism & Excursions',
   'services.tourism.subtitle': 'Discover Morocco\'s most iconic and hidden destinations.',
   'services.gallery.title': 'Discover the Beauty of Morocco',
   'services.transport.title': 'Transportation',
-  'services.transport.subtitle': 'Comfortable, reliable and private travel across Morocco.',
-  'services.accommodation.title': 'Accommodation',
-  'services.accommodation.subtitle': 'Six hand-picked properties in Marrakech, bookable online.',
+  'services.transport.subtitle': 'Private airport, hotel, and intercity transfers with a professional driver and the freedom to travel at your own pace.',
   'services.contactWhatsapp': 'Contact on WhatsApp',
-  'services.bookExternal': 'View & Book',
   'service.private-transportation.title': 'Private Transportation',
   'service.private-transportation.body': 'Travel in comfort with a private vehicle and driver, available for half-day or full-day bookings across Marrakech and beyond.',
   'service.airport-transfers.title': 'Airport Transfers',
   'service.airport-transfers.body': 'Stress-free pickup and drop-off at Marrakech Menara Airport, with meet-and-greet and luggage assistance included.',
+  'service.hotel-transfers.title': 'Hotel Transfers',
+  'service.hotel-transfers.body': 'Convenient private transfers between your hotel, the airport, and the places you want to explore.',
   'service.morocco-excursions.title': 'Morocco Excursions',
   'service.morocco-excursions.body': 'Guided day trips and multi-day adventures to the Sahara, Atlas Mountains, Essaouira and more.',
   'service.private-driver.title': 'Private Driver',
   'service.private-driver.body': 'A dedicated, professional English-speaking driver at your service for the duration of your stay.',
   'service.customized-trips.title': 'Customized Trips',
   'service.customized-trips.body': 'Tailor-made itineraries built around your interests, schedule and budget — your trip, your way.',
-  'service.holiday-apartments.title': 'Holiday Apartments',
-  'service.holiday-apartments.body': 'Comfortable, well-located apartments in Marrakech available to book on Airbnb and Booking.com.',
   'contact.title': 'Get in Touch',
   'contact.subtitle': 'Tell us about your trip and we\'ll get back to you on WhatsApp.',
   'contact.fullName': 'Full Name',
@@ -444,21 +460,47 @@ const en: Record<TranslationKey, string> = {
 };
 
 const fr: Record<TranslationKey, string> = {
+  'brand.slogan': 'Découvrez le Maroc, vivez la différence.',
   'nav.home': 'Accueil',
+  'nav.about': 'À propos',
+  'nav.experiences': 'Expériences',
   'nav.services': 'Services',
   'nav.contact': 'Contact',
   'nav.bookNow': 'Réserver',
-  'hero.title': 'Découvrez le Maroc, voyagez au-delà des attentes.',
-  'hero.description': 'Explorez le Maroc avec Ayoub — transport privé, excursions inoubliables et hébergement confortable.',
-  'hero.exploreServices': 'Nos Services',
-  'hero.bookStay': 'Réserver votre séjour',
-  'intro.title': 'Bienvenue chez Atlas By Ayoub',
-  'intro.body1': 'Né au cœur de Marrakech, Atlas By Ayoub est votre partenaire de confiance pour découvrir le vrai Maroc. Nous combinons savoir local et hospitalité authentique pour créer des voyages bien au-delà de l\'ordinaire.',
-  'intro.body2': 'Des dunes dorées du Sahara aux souks animés de Marrakech, chaque voyage est personnalisé selon vos envies — votre rythme, vos intérêts, votre confort.',
+  'hero.title': 'Découvrez la magie du Maroc',
+  'hero.description': 'Vivez le Maroc à travers des circuits privés, des aventures inoubliables et des voyages personnalisés avec Abdelilah.',
+  'hero.exploreServices': 'Découvrir nos expériences',
+  'intro.title': 'Votre porte d’entrée privée sur le Maroc',
+  'intro.body1': 'Basé à Marrakech, Abdelilah Private Tours associe une connaissance approfondie du pays à une hospitalité marocaine sincère pour créer des voyages qui vous ressemblent.',
+  'intro.body2': 'Des contreforts de l’Atlas au désert et à la côte atlantique, votre itinéraire s’adapte à vos envies, à votre rythme et à votre confort.',
   'featured.title': 'Services en vedette',
   'featured.subtitle': 'Tout ce qu\'il faut pour un voyage marocain sans souci, au même endroit.',
+  'experience.marrakech': 'Visites de Marrakech',
+  'experience.atlas': 'Excursions dans l’Atlas',
+  'experience.ourika': 'Vallée de l’Ourika',
+  'experience.essaouira': 'Excursions à Essaouira',
+  'experience.sahara': 'Aventures dans le Sahara',
+  'experience.agafay': 'Expériences dans le désert d’Agafay',
+  'experience.kasbah': 'Ouarzazate et Aït Ben Haddou',
+  'experience.custom': 'Circuits privés sur mesure',
+  'experience.custom.description': 'Partagez vos envies et nous créerons un voyage privé au Maroc selon vos centres d’intérêt, votre calendrier et votre style.',
+  'desert.title': 'Le désert, à votre rythme',
+  'desert.subtitle': 'Balades en quad dans les paysages d’Agafay, couchers de soleil dorés et soirées paisibles : découvrez le désert à votre rythme.',
   'destinations.title': 'Destinations populaires',
   'destinations.subtitle': 'Explorez les plus beaux coins du Maroc.',
+  'citiesGallery.eyebrow': 'Les couleurs du Maroc',
+  'citiesGallery.title': 'Six villes. Six univers.',
+  'citiesGallery.subtitle': 'Des médinas bleues aux portes dorées du Sahara, découvrez la ville qui vous ressemble.',
+  'citiesGallery.hint': 'Survolez pour déployer les cartes ; utilisez les flèches pour voir les photos',
+  'citiesGallery.count': 'destinations',
+  'citiesGallery.previousImage': 'Photo précédente',
+  'citiesGallery.nextImage': 'Photo suivante',
+  'citiesGallery.marrakech': 'La Ville rouge',
+  'citiesGallery.casablanca': 'La Ville blanche',
+  'citiesGallery.chefchaouen': 'La Ville bleue',
+  'citiesGallery.rabat': 'La Ville verte',
+  'citiesGallery.fes': 'La Ville brune',
+  'citiesGallery.merzouga': 'Le désert doré',
   'destinations.marrakech.description': 'Découvrez la Ville rouge et ses souks colorés, ses palais historiques et ses places animées. Vivez la magie de la culture et des traditions marocaines.',
   'destinations.atlas.description': 'Évadez-vous dans les magnifiques montagnes de l’Atlas et découvrez les villages berbères traditionnels, des paysages grandioses et des vues spectaculaires.',
   'destinations.agafay.description': 'Découvrez la magie du désert d’Agafay, ses paysages rocheux dorés, ses couchers de soleil inoubliables et ses aventures authentiques aux portes de Marrakech.',
@@ -549,20 +591,6 @@ const fr: Record<TranslationKey, string> = {
   'destinations.activity.kasbahVisits': 'Visites de kasbahs',
   'destinations.activity.rockPhotography': 'Photographie de formations rocheuses',
   'destinations.activity.berberVillageDiscovery': 'Découverte de villages berbères',
-  'accommodation.title': 'Trouvez votre séjour idéal à Marrakech',
-  'accommodation.subtitle': 'Réservez l\'une de nos six propriétés sélectionnées sur Airbnb ou Booking.com.',
-  'accommodation.all': 'Tous',
-  'accommodation.airbnb': 'Airbnb',
-  'accommodation.booking': 'Booking.com',
-  'accommodation.viewBook': 'Voir & Réserver',
-  'accommodation.airbnbLabel': 'Airbnb',
-  'accommodation.bookingLabel': 'Booking.com',
-  'accommodation.listing1.title': 'Appartement plaza',
-  'accommodation.listing1.description': 'L’hébergement Appartement plaza est idéalement placé à Marrakech, dans le quartier de Guéliz. Il comprend une terrasse.',
-  'accommodation.listing2.title': 'Appartement lumineux de 2 chambres à Guéliz, près de la Plaza, avec parking gratuit',
-  'accommodation.listing2.description': 'L’hébergement Appartement lumineux de 2 chambres à Guéliz, près de la Plaza, avec parking gratuit vous accueille à Marrakech.',
-  'accommodation.listing3.title': 'Gueliz Appartement',
-  'accommodation.listing3.description': 'Situé à Marrakech, l’hébergement Gueliz Appartement propose un jardin. Cet appartement possède un parking privé gratuit, une réception ouverte 24h/24 et une connexion Wi-Fi gratuite.',
   'why.title': 'Pourquoi nous choisir',
   'why.subtitle': 'Voyagez avec confiance, confort et un local de confiance.',
   'why.personalized.title': 'Voyage personnalisé',
@@ -578,35 +606,31 @@ const fr: Record<TranslationKey, string> = {
   'cta.title': 'Prêt à découvrir le Maroc ?',
   'cta.subtitle': 'Planifions ensemble votre voyage parfait. Contactez-nous dès aujourd\'hui.',
   'cta.explore': 'Nos Services',
-  'cta.contact': 'Contacter Ayoub',
-  'footer.description': 'Atlas By Ayoub — votre partenaire de voyage marocain pour le transport privé, les excursions inoubliables et l\'hébergement confortable à Marrakech.',
+  'cta.contact': 'Nous contacter',
+  'footer.description': 'Abdelilah Private Tours, votre partenaire à Marrakech pour le transport privé et les excursions à travers le Maroc.',
   'footer.navigation': 'Navigation',
   'footer.transportation': 'Transport',
-  'footer.accommodation': 'Hébergement',
   'footer.contact': 'Contact',
   'footer.rights': 'Tous droits réservés.',
-  'footer.tagline': 'Explorez au-delà de l\'ordinaire.',
+  'footer.tagline': 'Découvrez le Maroc, vivez la différence.',
   'services.tourism.title': 'Tourisme & Excursions',
   'services.tourism.subtitle': 'Découvrez les destinations les plus emblématiques et secrètes du Maroc.',
   'services.gallery.title': 'Découvrez la beauté du Maroc',
   'services.transport.title': 'Transport',
-  'services.transport.subtitle': 'Voyage confortable, fiable et privé à travers le Maroc.',
-  'services.accommodation.title': 'Hébergement',
-  'services.accommodation.subtitle': 'Six propriétés sélectionnées à Marrakech, réservables en ligne.',
+  'services.transport.subtitle': 'Transferts privés vers l’aéroport, les hôtels et entre les villes, avec un chauffeur professionnel et la liberté de voyager à votre rythme.',
   'services.contactWhatsapp': 'Contacter sur WhatsApp',
-  'services.bookExternal': 'Voir & Réserver',
   'service.private-transportation.title': 'Transport privé',
   'service.private-transportation.body': 'Voyagez confortablement avec un véhicule privé et chauffeur, pour une demi-journée ou une journée complète.',
   'service.airport-transfers.title': 'Transferts aéroport',
   'service.airport-transfers.body': 'Prise en charge et dépose sans stress à l\'aéroport de Marrakech Menara, avec assistance bagages.',
+  'service.hotel-transfers.title': 'Transferts vers les hôtels',
+  'service.hotel-transfers.body': 'Des transferts privés pratiques entre votre hôtel, l’aéroport et les lieux que vous souhaitez découvrir.',
   'service.morocco-excursions.title': 'Excursions au Maroc',
   'service.morocco-excursions.body': 'Sorties à la journée et aventures de plusieurs jours vers le Sahara, l\'Atlas, Essaouira et plus.',
   'service.private-driver.title': 'Chauffeur privé',
   'service.private-driver.body': 'Un chauffeur professionnel anglophone dédié pendant toute la durée de votre séjour.',
   'service.customized-trips.title': 'Voyages sur mesure',
   'service.customized-trips.body': 'Itinéraires personnalisés selon vos intérêts, votre planning et votre budget.',
-  'service.holiday-apartments.title': 'Appartements de vacances',
-  'service.holiday-apartments.body': 'Appartements confortables et bien situés à Marrakech, réservables sur Airbnb et Booking.com.',
   'contact.title': 'Contactez-nous',
   'contact.subtitle': 'Parlez-nous de votre voyage et nous vous répondrons sur WhatsApp.',
   'contact.fullName': 'Nom complet',
@@ -666,21 +690,47 @@ const fr: Record<TranslationKey, string> = {
 };
 
 const ar: Record<TranslationKey, string> = {
+  'brand.slogan': 'اكتشف المغرب، وعِش تجربة مختلفة.',
   'nav.home': 'الرئيسية',
+  'nav.about': 'من نحن',
+  'nav.experiences': 'التجارب',
   'nav.services': 'الخدمات',
   'nav.contact': 'اتصل بنا',
   'nav.bookNow': 'احجز الآن',
-  'hero.title': 'اكتشف المغرب، سافر بما يتجاوز التوقعات.',
-  'hero.description': 'اكتشف المغرب مع أيوب — نقل خاص، رحلات لا تُنسى وإقامة مريحة.',
-  'hero.exploreServices': 'استكشف الخدمات',
-  'hero.bookStay': 'احجز إقامتك',
-  'intro.title': 'مرحباً بك في أطلس بأيوب',
-  'intro.body1': 'من قلب مراكش، أطلس بأيوب هو شريكك الموثوق لاكتشاف المغرب الحقيقي. نمزج المعرفة المحلية بالضيافة الأصيلة لصنع رحلات تتجاوز المألوف.',
-  'intro.body2': 'من كثبان الصحراء الذهبية إلى أسواق مراكش النابضة، كل رحلة مصممة خصيصاً لك — وفق وتيرتك واهتماماتك وراحتك.',
+  'hero.title': 'اكتشف سحر المغرب',
+  'hero.description': 'عِش المغرب من خلال جولات خاصة ومغامرات لا تُنسى ورحلات مصممة خصيصاً لك مع عبد الإله.',
+  'hero.exploreServices': 'اكتشف تجاربنا',
+  'intro.title': 'بوابتك الخاصة لاكتشاف المغرب',
+  'intro.body1': 'من مراكش، تجمع جولات عبد الإله الخاصة بين المعرفة المحلية العميقة وكرم الضيافة المغربية لتصميم رحلة تناسبك.',
+  'intro.body2': 'من سفوح الأطلس إلى الصحراء والساحل الأطلسي، نصمم مسارك وفق اهتماماتك ووتيرتك وراحتك.',
   'featured.title': 'الخدمات المميزة',
   'featured.subtitle': 'كل ما تحتاجه لرحلة مغربية سلسة، في مكان واحد.',
+  'experience.marrakech': 'جولات مدينة مراكش',
+  'experience.atlas': 'رحلات جبال الأطلس',
+  'experience.ourika': 'وادي أوريكا',
+  'experience.essaouira': 'رحلات إلى الصويرة',
+  'experience.sahara': 'مغامرات الصحراء الكبرى',
+  'experience.agafay': 'تجارب صحراء أكفاي',
+  'experience.kasbah': 'ورزازات وآيت بن حدو',
+  'experience.custom': 'جولات خاصة مخصصة',
+  'experience.custom.description': 'أخبرنا بما تحب، وسنصمم رحلة خاصة في المغرب تناسب اهتماماتك ووقتك وأسلوب سفرك.',
+  'desert.title': 'مغامرات صحراوية على طريقتك',
+  'desert.subtitle': 'من جولات الدراجات الرباعية في أكفاي إلى غروب الشمس الذهبي والأمسيات الهادئة، اكتشف الصحراء وفق وتيرتك.',
   'destinations.title': 'الوجهات الشهيرة',
   'destinations.subtitle': 'استكشف أجمل زوايا المغرب.',
+  'citiesGallery.eyebrow': 'ألوان المغرب',
+  'citiesGallery.title': 'ست مدن، ستة عوالم مختلفة',
+  'citiesGallery.subtitle': 'من المدن العتيقة الزرقاء إلى أطراف الصحراء الذهبية، اكتشف المدينة التي تناديك.',
+  'citiesGallery.hint': 'مرر المؤشر لنشر البطاقات، واستخدم الأسهم لتصفح الصور',
+  'citiesGallery.count': 'وجهات',
+  'citiesGallery.previousImage': 'الصورة السابقة',
+  'citiesGallery.nextImage': 'الصورة التالية',
+  'citiesGallery.marrakech': 'المدينة الحمراء',
+  'citiesGallery.casablanca': 'المدينة البيضاء',
+  'citiesGallery.chefchaouen': 'المدينة الزرقاء',
+  'citiesGallery.rabat': 'المدينة الخضراء',
+  'citiesGallery.fes': 'المدينة البنية',
+  'citiesGallery.merzouga': 'الصحراء الذهبية',
   'destinations.marrakech.description': 'اكتشف المدينة الحمراء وأسواقها الملونة وقصورها التاريخية وساحاتها النابضة بالحياة. عِش سحر الثقافة والتقاليد المغربية.',
   'destinations.atlas.description': 'اهرب إلى جبال الأطلس الخلابة، واكتشف القرى الأمازيغية التقليدية والمناظر الطبيعية المهيبة والإطلالات الجبلية الساحرة.',
   'destinations.agafay.description': 'استمتع بسحر صحراء أكفاي ومناظرها الصخرية الذهبية وغروب الشمس الذي لا يُنسى ومغامراتها الصحراوية الأصيلة بالقرب من مراكش.',
@@ -771,20 +821,6 @@ const ar: Record<TranslationKey, string> = {
   'destinations.activity.kasbahVisits': 'زيارة القصبات',
   'destinations.activity.rockPhotography': 'تصوير التكوينات الصخرية',
   'destinations.activity.berberVillageDiscovery': 'اكتشاف القرى الأمازيغية',
-  'accommodation.title': 'اعثر على إقامتك المثالية في مراكش',
-  'accommodation.subtitle': 'احجز إحدى عقاراتنا الستة على Airbnb أو Booking.com.',
-  'accommodation.all': 'الكل',
-  'accommodation.airbnb': 'Airbnb',
-  'accommodation.booking': 'Booking.com',
-  'accommodation.viewBook': 'عرض وحجز',
-  'accommodation.airbnbLabel': 'Airbnb',
-  'accommodation.bookingLabel': 'Booking.com',
-  'accommodation.listing1.title': 'شقة بلازا',
-  'accommodation.listing1.description': 'تقع شقة بلازا في موقع مثالي بمدينة مراكش، في حي كليز. وتضم تراسًا.',
-  'accommodation.listing2.title': 'شقة مضيئة بغرفتي نوم في كليز، بالقرب من بلازا، مع موقف سيارات مجاني',
-  'accommodation.listing2.description': '.ترحب بكم شقة مضيئة بغرفتي نوم في كليز، بالقرب من بلازا، مع موقف سيارات مجاني في مراكش،',
-  'accommodation.listing3.title': 'شقة كليز',
-  'accommodation.listing3.description': 'يقع مكان الإقامة Gueliz Appartement في مراكش ويضم حديقة. وتوفر هذه الشقة مواقف خاصة مجانية للسيارات، ومكتب استقبال يعمل على مدار الساعة، وخدمة واي فاي مجانية.',
   'why.title': 'لماذا تختارنا',
   'why.subtitle': 'سافر بثقة وراحة مع شخص محلي تثق به.',
   'why.personalized.title': 'سفر مخصص',
@@ -800,35 +836,31 @@ const ar: Record<TranslationKey, string> = {
   'cta.title': 'هل أنت مستعد لاكتشاف المغرب؟',
   'cta.subtitle': 'لنخطط رحلتك المثالية معاً. تواصل معنا اليوم وابدأ رحلتك.',
   'cta.explore': 'استكشف الخدمات',
-  'cta.contact': 'اتصل بأيوب',
-  'footer.description': 'أطلس بأيوب — شريكك الموثوق للسفر في المغرب، نقل خاص ورحلات لا تُنسى وإقامة مريحة في مراكش.',
+  'cta.contact': 'تواصل معنا',
+  'footer.description': 'جولات عبد الإله الخاصة شريكك في مراكش للنقل الخاص والرحلات المميزة في جميع أنحاء المغرب.',
   'footer.navigation': 'التنقل',
   'footer.transportation': 'النقل',
-  'footer.accommodation': 'الإقامة',
   'footer.contact': 'اتصل بنا',
   'footer.rights': 'جميع الحقوق محفوظة.',
-  'footer.tagline': 'استكشف ما يتجاوز المألوف.',
+  'footer.tagline': 'اكتشف المغرب، وعِش تجربة مختلفة.',
   'services.tourism.title': 'السياحة والرحلات',
   'services.tourism.subtitle': 'اكتشف أشهر وأخفى وجهات المغرب.',
   'services.gallery.title': 'اكتشف جمال المغرب',
   'services.transport.title': 'النقل',
-  'services.transport.subtitle': 'سفر مريح وموثوق وخاص عبر المغرب.',
-  'services.accommodation.title': 'الإقامة',
-  'services.accommodation.subtitle': 'ستة عقارات مختارة في مراكش، قابلة للحجز عبر الإنترنت.',
+  'services.transport.subtitle': 'تنقلات خاصة إلى المطار والفنادق وبين المدن، مع سائق محترف وحرية السفر وفق وتيرتك.',
   'services.contactWhatsapp': 'تواصل عبر واتساب',
-  'services.bookExternal': 'عرض وحجز',
   'service.private-transportation.title': 'النقل الخاص',
   'service.private-transportation.body': 'سافر براحة مع مركبة وسائق خاص، لنصف يوم أو يوم كامل في مراكش وما حولها.',
   'service.airport-transfers.title': 'النقل من وإلى المطار',
   'service.airport-transfers.body': 'استقبال وتوصيل بدون توتر من مطار مراكش المنارة، مع المساعدة في الأمتعة.',
+  'service.hotel-transfers.title': 'النقل إلى الفنادق',
+  'service.hotel-transfers.body': 'تنقلات خاصة ومريحة بين الفندق والمطار والأماكن التي ترغب في زيارتها.',
   'service.morocco-excursions.title': 'رحلات في المغرب',
   'service.morocco-excursions.body': 'رحلات يومية ومغامرات متعددة الأيام إلى الصحراء وأطلس والصويرة والمزيد.',
   'service.private-driver.title': 'سائق خاص',
   'service.private-driver.body': 'سائق محترف يتحدث الإنجليزية في خدمتك طوال فترة إقامتك.',
   'service.customized-trips.title': 'رحلات مخصصة',
   'service.customized-trips.body': 'مسارات مصممة حسب اهتماماتك وجدولك وميزانيتك — رحلتك بطريقتك.',
-  'service.holiday-apartments.title': 'شقق عطلات',
-  'service.holiday-apartments.body': 'شقق مريحة وموقع ممتاز في مراكش قابلة للحجز على Airbnb وBooking.com.',
   'contact.title': 'تواصل معنا',
   'contact.subtitle': 'أخبرنا عن رحلتك وسنرد عليك عبر واتساب.',
   'contact.fullName': 'الاسم الكامل',

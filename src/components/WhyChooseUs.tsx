@@ -41,14 +41,14 @@ function FeatureCard({
         >
             {/* Icon Badge matching your reference image */}
             <span
-                className={`flex items-center justify-center rounded-2xl bg-[#FAF5EB] text-[#C59B49] ring-1 ring-gold/20 transition-all duration-300 group-hover:scale-105 group-hover:bg-gold group-hover:text-white ${
+                className={`flex items-center justify-center rounded-2xl bg-ivory text-gold ring-1 ring-gold/20 transition-all duration-300 group-hover:scale-105 group-hover:bg-gold group-hover:text-white ${
                     featured ? 'h-20 w-20' : 'h-14 w-14'
                 }`}
             >
         <Icon className={featured ? 'h-9 w-9 stroke-[1.75]' : 'h-6 w-6 stroke-[1.75]'} />
       </span>
 
-            <h3 className="mt-5 font-display text-lg font-semibold uppercase tracking-wide text-[#9A742E]">
+            <h3 className="mt-5 font-display text-lg font-semibold uppercase tracking-wide text-navy">
                 {t(titleKey)}
             </h3>
 
@@ -87,7 +87,7 @@ export default function WhyChooseUs() {
                         </p>
 
                         {/* Brushed Gold Accent Bar */}
-                        <div className="mt-6 h-1.5 w-36 rounded-full bg-gradient-to-r from-[#C59B49] via-[#E2C275] to-[#C59B49]" />
+                        <div className="mt-6 h-1 w-20 rounded-full bg-gold" />
                     </div>
 
                     {/* Right 3-Column Bento Grid (5 Cards Balanced) */}

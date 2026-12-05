@@ -7,20 +7,20 @@ export default {
     extend: {
       colors: {
         navy: {
-          DEFAULT: '#142D4E',
-          dark: '#0D2038',
+          DEFAULT: '#173D35',
+          dark: '#102C27',
         },
         gold: {
-          DEFAULT: '#D4A85A',
-          hover: '#BD9148',
+          DEFAULT: '#C6A46A',
+          hover: '#B38F55',
         },
-        ivory: '#F5F3EF',
-        beige: '#E8DCC8',
+        ivory: '#F8F5EF',
+        beige: '#D8C3A5',
       },
 
       fontFamily: {
         display: ['"Playfair Display"', 'serif'],
-        body: ['Poppins', 'sans-serif'],
+        body: ['Manrope', 'sans-serif'],
       },
 
       maxWidth: {

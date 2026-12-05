@@ -1,10 +1,10 @@
 
 import { useEffect, useState } from 'react';
-import { Link, NavLink, useLocation } from 'react-router-dom';
-import { Menu, X, Compass } from 'lucide-react';
+import { Link, useLocation } from 'react-router-dom';
+import { Menu, X } from 'lucide-react';
 import { useI18n } from '@/i18n/I18nContext';
-import { business } from '@/data/business';
 import LanguageSelector from './LanguageSelector';
+import BrandLogo from './BrandLogo';
 
 export default function Navbar() {
   const { t } = useI18n();
@@ -36,67 +36,51 @@ export default function Navbar() {
     };
   }, [mobileOpen]);
 
-  const navLink = ({ isActive }: { isActive: boolean }) =>
-      `relative text-sm font-medium transition-colors
-    after:absolute after:-bottom-1 after:start-0 after:h-0.5
-    after:rounded-full after:bg-gold after:transition-all after:duration-300 ${
-          isActive
-              ? 'text-gold after:w-full'
-              : 'text-white/90 hover:text-white after:w-0 hover:after:w-full'
-      }`;
+  const navLinks = [
+    { to: '/', label: t('nav.home') },
+    { to: '/#about', label: t('nav.about') },
+    { to: '/#experiences', label: t('nav.experiences') },
+    { to: '/services', label: t('nav.services') },
+    { to: '/contact', label: t('nav.contact') },
+  ];
+
+  const handleHomeClick = () => {
+    if (location.pathname === '/') {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+  };
+
+  const handleMobileNavigation = (to: string) => {
+    if (to === '/') handleHomeClick();
+    setMobileOpen(false);
+  };
 
   const isHome = location.pathname === '/';
   const solid = scrolled || !isHome || mobileOpen;
-
-  const mobileLinks = [
-    { to: '/', label: t('nav.home'), end: true },
-    { to: '/services', label: t('nav.services'), end: false },
-    { to: '/contact', label: t('nav.contact'), end: false },
-  ];
 
   return (
       <header
           className={`fixed inset-x-0 top-0 z-50 transition-all duration-500 ${
               solid
-                  ? 'bg-navy-dark/95 shadow-lg shadow-navy-dark/30 backdrop-blur-md py-3'
-                  : 'bg-transparent py-5'
+                  ? 'bg-navy-dark/95 py-3 shadow-lg shadow-navy-dark/20 backdrop-blur-md'
+                  : 'bg-gradient-to-b from-navy-dark/55 to-transparent py-5'
           }`}
       >
-        <nav className="mx-auto flex max-w-8xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8">
-
-          {/* LOGO */}
-          <Link
-              to="/"
-              className="flex shrink-0 items-center gap-2.5"
-              aria-label={business.brand}
-          >
-          <span className="flex h-10 w-10 items-center justify-center rounded-full border border-gold/40 bg-navy-dark">
-            <Compass className="h-5 w-5 text-gold" />
-          </span>
-
-            <span className="flex flex-col leading-none">
-            <span className="font-display text-lg font-semibold tracking-wide text-white">
-              ATLAS
-            </span>
-            <span className="text-[0.6rem] font-medium tracking-[0.2em] text-gold">
-              BY AYOUB
-            </span>
-          </span>
-          </Link>
+        <nav className="mx-auto flex max-w-8xl items-center justify-between gap-3 px-4 sm:px-6 lg:px-8" aria-label="Main navigation">
+          <BrandLogo />
 
           {/* DESKTOP NAVIGATION */}
-          <div className="hidden items-center gap-8 lg:flex">
-            <NavLink to="/" className={navLink} end>
-              {t('nav.home')}
-            </NavLink>
-
-            <NavLink to="/services" className={navLink}>
-              {t('nav.services')}
-            </NavLink>
-
-            <NavLink to="/contact" className={navLink}>
-              {t('nav.contact')}
-            </NavLink>
+          <div className="hidden items-center gap-3 lg:flex xl:gap-6">
+            {navLinks.map((item) => (
+              <Link
+                key={item.to}
+                to={item.to}
+                onClick={item.to === '/' ? handleHomeClick : undefined}
+                className="whitespace-nowrap text-sm font-medium text-white/90 transition-colors hover:text-gold"
+              >
+                {item.label}
+              </Link>
+            ))}
           </div>
 
           {/* DESKTOP ACTIONS */}
@@ -105,7 +89,7 @@ export default function Navbar() {
 
             <Link
                 to="/contact"
-                className="rounded-full bg-gold px-5 py-2 text-sm font-semibold text-navy-dark transition-colors duration-300 hover:bg-gold-hover"
+                className="rounded-full bg-gold px-5 py-2.5 text-sm font-semibold text-navy-dark transition-colors duration-300 hover:bg-gold-hover"
             >
               {t('nav.bookNow')}
             </Link>
@@ -150,21 +134,15 @@ export default function Navbar() {
 
             {/* MOBILE LINKS */}
             <div className="flex flex-col gap-1">
-              {mobileLinks.map((item) => (
-                  <NavLink
+              {navLinks.map((item) => (
+                  <Link
                       key={item.to}
                       to={item.to}
-                      end={item.end}
-                      className={({ isActive }) =>
-                          `rounded-xl px-4 py-3 text-base font-medium transition-colors ${
-                              isActive
-                                  ? 'bg-gold/15 text-gold'
-                                  : 'text-white/90 hover:bg-white/5 hover:text-gold'
-                          }`
-                      }
+                      className="rounded-xl px-4 py-3 text-base font-medium text-white/90 transition-colors hover:bg-white/5 hover:text-gold"
+                      onClick={() => handleMobileNavigation(item.to)}
                   >
                     {item.label}
-                  </NavLink>
+                  </Link>
               ))}
             </div>
 

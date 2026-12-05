@@ -1,67 +1,16 @@
 export const business = {
-  brand: 'ATLAS BY AYOUB',
-  slogan: 'EXPLORE BEYOND THE ORDINARY.',
-  tagline: 'Discover Morocco with Ayoub.',
+  brand: 'ABDELILAH PRIVATE TOURS',
+  slogan: 'Discover Morocco, Experience the Difference.',
+  tagline: 'Marrakech · Morocco',
   location: 'Marrakech, Morocco',
   // Configurable contact details — replace with verified values.
-  whatsapp: '+212 6 61 47 91 50',
-  email: '',
+  whatsapp: '+212666416118',
+  email: 'Abdelilahhamham956@gmail.com',
   languages: ['en', 'fr', 'ar'] as const,
   defaultLanguage: 'en' as const,
 };
 
 export type Language = (typeof business.languages)[number];
-
-export const accommodations = [
-  {
-    id: 'airbnb-1',
-    platform: 'airbnb' as const,
-    titleKey: 'accommodation.listing1.title',
-    descriptionKey: 'accommodation.listing1.description',
-    image: '/app3/imageP3-1.jpg',
-    url: 'https://ar.airbnb.com/rooms/1588423526895432275?unique_share_id=139e24ef-9504-4b56-9598-20819c547391&viralityEntryPoint=1&s=76',
-  },
-  {
-    id: 'airbnb-2',
-    platform: 'airbnb' as const,
-    titleKey: 'accommodation.listing2.title',
-    descriptionKey: 'accommodation.listing2.description',
-    image: '/app2/imageP2-3.jpg',
-    url: 'https://ar.airbnb.com/rooms/1702162817838131957?unique_share_id=0653b48d-804e-4640-89ac-46eac864c25d&viralityEntryPoint=1&s=76',
-  },
-  {
-    id: 'airbnb-3',
-    platform: 'airbnb' as const,
-    titleKey: 'accommodation.listing3.title',
-    descriptionKey: 'accommodation.listing3.description',
-    image: '/app1/imageP1-3.jpg',
-    url: 'https://ar.airbnb.com/rooms/1582098938920964165?unique_share_id=557e4421-3a3b-43ef-be84-d33b4e420caa&viralityEntryPoint=1&s=76',
-  },
-  {
-    id: 'booking-1',
-    platform: 'booking' as const,
-    titleKey: 'accommodation.listing1.title',
-    descriptionKey: 'accommodation.listing1.description',
-    image: '/app3/imageP3-3.jpg',
-    url: 'https://www.booking.com/Pulse-PcaHn4',
-  },
-  {
-    id: 'booking-2',
-    platform: 'booking' as const,
-    titleKey: 'accommodation.listing2.title',
-    descriptionKey: 'accommodation.listing2.description',
-    image: '/app2/imageP2-2.jpg',
-    url: 'https://www.booking.com/Pulse-eySeEa',
-  },
-  {
-    id: 'booking-3',
-    platform: 'booking' as const,
-    titleKey: 'accommodation.listing3.title',
-    descriptionKey: 'accommodation.listing3.description',
-    image: '/app1/imageP1-4.jpg',
-    url: 'https://www.booking.com/Pulse-EkD6P1',
-  },
-];
 
 export const destinations = [
   {
@@ -200,11 +149,6 @@ export const services = [
     icon: 'Route',
     image:  '/cars/car6.jpg',
   },
-  {
-    id: 'holiday-apartments',
-    icon: 'Building2',
-    image: '/app1/imageP1-1.jpg',
-  },
 ];
 
 export const experiences = [
@@ -264,38 +208,22 @@ export interface GalleryImage {
   alt: string;
 }
 
-export const galleryImages: GalleryImage[] = [
-  { id: 1, src: '/gallery/image-01.jpg', alt: 'Morocco landscape' },
-  { id: 2, src: '/gallery/image-02.jpg', alt: 'Morocco landscape' },
-  { id: 3, src: '/gallery/image-03.jpg', alt: 'Morocco landscape' },
-  { id: 4, src: '/gallery/image-04.jpg', alt: 'Morocco landscape' },
-  { id: 5, src: '/gallery/image-05.jpg', alt: 'Morocco landscape' },
-  { id: 6, src: '/gallery/image-06.jpg', alt: 'Morocco landscape' },
-  { id: 7, src: '/gallery/image-07.jpg', alt: 'Morocco landscape' },
-  { id: 8, src: '/gallery/image-08.jpg', alt: 'Morocco landscape' },
-  { id: 9, src: '/gallery/image-09.jpg', alt: 'Morocco landscape' },
-  { id: 10, src: '/gallery/image-10.jpg', alt: 'Morocco landscape' },
-  { id: 11, src: '/gallery/image-11.jpg', alt: 'Morocco landscape' },
-  { id: 12, src: '/gallery/image-12.jpg', alt: 'Morocco landscape' },
-  { id: 13, src: '/gallery/image-13.jpg', alt: 'Morocco landscape' },
-  { id: 14, src: '/gallery/image-14.jpg', alt: 'Morocco landscape' },
-  { id: 15, src: '/gallery/image-15.jpg', alt: 'Morocco landscape' },
-  { id: 16, src: '/gallery/image-16.jpg', alt: 'Morocco landscape' },
-  { id: 17, src: '/gallery/image-17.jpg', alt: 'Morocco landscape' },
-  { id: 18, src: '/gallery/image-18.jpg', alt: 'Morocco landscape' },
-  { id: 19, src: '/gallery/image-19.jpg', alt: 'Morocco landscape' },
-  { id: 20, src: '/gallery/image-20.jpg', alt: 'Morocco landscape' },
-  { id: 21, src: '/gallery/image-21.jpg', alt: 'Morocco landscape' },
-  { id: 22, src: '/gallery/image-22.jpg', alt: 'Morocco landscape' },
-  { id: 23, src: '/gallery/image-23.jpg', alt: 'Morocco landscape' },
-  { id: 24, src: '/gallery/image-24.jpg', alt: 'Morocco landscape' },
-  { id: 25, src: '/gallery/image-25.jpg', alt: 'Morocco landscape' },
-  { id: 26, src: '/gallery/image-26.jpg', alt: 'Morocco landscape' },
-  { id: 27, src: '/gallery/image-27.jpg', alt: 'Morocco landscape' },
-  { id: 28, src: '/gallery/image-28.jpg', alt: 'Morocco landscape' },
-  { id: 29, src: '/gallery/image-29.jpg', alt: 'Morocco landscape' },
-  { id: 30, src: '/gallery/image-30.jpg', alt: 'Morocco landscape' },
+const galleryCities = [
+  { name: 'Marrakech', prefix: 'marrakech', count: 9 },
+  { name: 'Casablanca', prefix: 'casablanca', count: 10 },
+  { name: 'Chefchaouen', prefix: 'chefchaouen', count: 10 },
+  { name: 'Rabat', prefix: 'rabat', count: 10 },
+  { name: 'Fes', prefix: 'fes', count: 10 },
+  { name: 'Merzouga', prefix: 'merzouga', count: 10 },
 ];
+
+export const galleryImages: GalleryImage[] = galleryCities.flatMap((city, cityIndex) =>
+  Array.from({ length: city.count }, (_, imageIndex) => ({
+    id: cityIndex * 10 + imageIndex + 1,
+    src: `/ville/${city.name}/${city.prefix}Image${imageIndex + 1}.jpeg`,
+    alt: `${city.name}, Morocco`,
+  })),
+);
 
 export const experienceImages = [
   { image: '/experiences-clients/experience1.jpeg' },

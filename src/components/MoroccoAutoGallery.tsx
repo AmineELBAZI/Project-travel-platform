@@ -22,14 +22,14 @@ export default function MoroccoAutoGallery() {
                         <div
                             key={`${row}-${group}-${image.id}`}
                             className="
-                group/card relative h-[180px] w-[260px] shrink-0
+                group/card relative h-[260px] w-[180px] shrink-0
                 overflow-hidden rounded-2xl bg-white/10
                 transition-all duration-700 ease-out
-                hover:z-20 hover:h-[230px] hover:w-[340px]
-                sm:h-[240px] sm:w-[360px]
-                sm:hover:h-[300px] sm:hover:w-[440px]
-                lg:h-[280px] lg:w-[420px]
-                lg:hover:h-[350px] lg:hover:w-[520px]
+                hover:z-20 hover:h-[340px] hover:w-[230px]
+                sm:h-[360px] sm:w-[240px]
+                sm:hover:h-[440px] sm:hover:w-[300px]
+                lg:h-[420px] lg:w-[280px]
+                lg:hover:h-[520px] lg:hover:w-[350px]
                 hover:shadow-2xl hover:shadow-gold/20
               "
                         >

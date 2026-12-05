@@ -38,10 +38,7 @@ interface FormState {
 type Errors = Partial<Record<keyof FormState, string>>;
 
 // Contact phone numbers
-const contactPhones = [
-    '+212 6 63 21 80 99',
-    '+212 6 61 47 91 50',
-];
+const contactPhones = [business.whatsapp];
 
 const initial: FormState = {
     fullName: '',
@@ -61,7 +58,7 @@ export default function Contact() {
     const [errors, setErrors] = useState<Errors>({});
 
     // Contact information
-    const displayEmail = business.email || 'Ayoubqouad@gmail.com';
+    const displayEmail = business.email;
 
     const displayLocation =
         business.location || 'Marrakech, Morocco';
@@ -133,7 +130,7 @@ export default function Contact() {
             : '-';
 
         const message = [
-            'Hello Ayoub (Atlas By Ayoub),',
+            'Hello Abdelilah Private Tours,',
             '',
             `Name: ${form.fullName}`,
             `Email: ${form.email}`,
@@ -223,11 +220,11 @@ export default function Contact() {
 
                                     <div>
                                         <h2 className="font-display text-xl font-semibold text-white">
-                                            Ayoub
+                                            Abdelilah
                                         </h2>
 
                                         <p className="text-xs text-gold">
-                                            Atlas By Ayoub • Marrakech
+                                            Abdelilah Private Tours • Marrakech
                                         </p>
                                     </div>
                                 </div>
