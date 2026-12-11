@@ -69,14 +69,14 @@ export default function SignatureExperiences() {
         </div>
       </section>
 
-      <section id="transportation" dir={dir} className="bg-navy-dark py-20 text-white sm:py-24">
-        <div className="mx-auto grid max-w-8xl items-center gap-12 px-4 sm:px-6 lg:grid-cols-2 lg:px-8">
-          <div className="relative min-h-[340px] overflow-hidden sm:min-h-[480px]">
-            <img src="/cars/car2.jpeg" alt="Private vehicle ready for a journey in Morocco" loading="lazy" className="absolute inset-0 h-full w-full object-cover" />
+      <section id="transportation" dir={dir} className="grid bg-navy-dark text-white lg:min-h-[560px] lg:grid-cols-2">
+        <div className="relative min-h-[340px] overflow-hidden sm:min-h-[480px] lg:min-h-full">
+            <img src="/cars/privateDriverImage.png" alt="Private vehicle and driver ready for a journey in Morocco" loading="lazy" className="absolute inset-0 h-full w-full object-cover" />
             <div className="absolute inset-0 bg-gradient-to-t from-navy-dark/70 to-transparent" />
             <span className="absolute bottom-5 start-5 inline-flex items-center gap-2 text-sm text-white"><MapPin className="h-4 w-4 text-gold" />{t('contact.location')}</span>
           </div>
-          <div>
+        <div className="flex items-center py-16">
+          <div className="mx-auto w-full max-w-xl px-6 sm:px-10 lg:px-12">
             <span className="text-xs font-semibold uppercase tracking-[0.25em] text-gold">{t('services.transport.title')}</span>
             <h2 className="mt-4 font-display text-3xl font-medium leading-tight sm:text-5xl">{t('services.transport.title')}</h2>
             <p className="mt-5 max-w-xl leading-relaxed text-white/75">{t('services.transport.subtitle')}</p>
