@@ -189,6 +189,7 @@ export type TranslationKey =
     | 'contact.send'
     | 'contact.info'
     | 'contact.location'
+    | 'contact.address'
     | 'contact.emailLabel'
     | 'contact.whatsappLabel'
     | 'contact.required'
@@ -441,6 +442,7 @@ const en: Record<TranslationKey, string> = {
   'contact.send': 'Send via WhatsApp',
   'contact.info': 'Contact Information',
   'contact.location': 'Marrakech, Morocco',
+  'contact.address': 'Address',
   'contact.emailLabel': 'Email',
   'contact.whatsappLabel': 'WhatsApp',
   'contact.required': 'This field is required.',
@@ -694,6 +696,7 @@ const fr: Record<TranslationKey, string> = {
   'contact.send': 'Envoyer via WhatsApp',
   'contact.info': 'Informations de contact',
   'contact.location': 'Marrakech, Maroc',
+  'contact.address': 'Adresse',
   'contact.emailLabel': 'Email',
   'contact.whatsappLabel': 'WhatsApp',
   'contact.required': 'Ce champ est requis.',
@@ -947,6 +950,7 @@ const ar: Record<TranslationKey, string> = {
   'contact.send': 'إرسال عبر واتساب',
   'contact.info': 'معلومات التواصل',
   'contact.location': 'مراكش، المغرب',
+  'contact.address': 'العنوان',
   'contact.emailLabel': 'البريد الإلكتروني',
   'contact.whatsappLabel': 'واتساب',
   'contact.required': 'هذا الحقل مطلوب.',
@@ -1201,6 +1205,7 @@ const es: Record<TranslationKey, string> = {
   'contact.send': 'Enviar por WhatsApp',
   'contact.info': 'Información de contacto',
   'contact.location': 'Marrakech, Marruecos',
+  'contact.address': 'Dirección',
   'contact.emailLabel': 'Correo electrónico',
   'contact.whatsappLabel': 'WhatsApp',
   'contact.required': 'Este campo es obligatorio.',

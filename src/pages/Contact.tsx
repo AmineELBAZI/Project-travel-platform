@@ -215,16 +215,16 @@ export default function Contact() {
                                 {/* Host Profile */}
                                 <div className="mt-4 flex items-center gap-4 rounded-xl border border-gold/25 bg-white/5 p-4 backdrop-blur-sm">
                                     <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full bg-gold font-display text-xl font-bold text-navy-dark shadow-md">
-                                        A
+                                        E
                                     </div>
 
                                     <div>
                                         <h2 className="font-display text-xl font-semibold text-white">
-                                            Abdelilah
+                                            {business.brand}
                                         </h2>
 
                                         <p className="text-xs text-gold">
-                                            EMAD EXCLUSIVE TOURS • Marrakech
+                                            {t('contact.location')}
                                         </p>
                                     </div>
                                 </div>
@@ -321,7 +321,7 @@ export default function Contact() {
 
                                         <div>
                                             <p className="font-medium text-white/95">
-                                                {t('contact.location')}
+                                                {t('contact.address')}
                                             </p>
 
                                             <p className="mt-0.5 text-white/75">
